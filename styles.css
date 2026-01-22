@@ -1,0 +1,183 @@
+/**************** GLOBAL STYLES ****************/
+body {
+  font-family: "Courier New", monospace;
+  background-color: #1a1a2e;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+
+  overflow: hidden;
+}
+
+.ui {
+  display: flex;
+  justify-content: space-between;
+  width: 480px;
+}
+
+#grid {
+  height: 432px;
+  width: 480px;
+  box-shadow:
+    0 2px 4px rgba(0, 0, 0, 0.5) inset,
+    0 1px 0 #fff;
+  display: flex;
+  flex-wrap: wrap;
+  background: url("images/u4DVsx6.png");
+  background-size: cover;
+  position: relative;
+}
+
+#grid div {
+  height: 48px;
+  width: 48px;
+}
+
+#temp-message {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  min-width: 180px;
+  transform: translate(-50%, -50%);
+  padding: 15px 25px;
+  border-radius: 8px;
+  font-weight: bold;
+  z-index: 20;
+  pointer-events: none;
+  background: rgba(0, 0, 0, 0.8);
+  text-align: center;
+}
+
+/**************** MAP ELEMENTS ****************/
+
+.left-wall {
+  background-image: url("images/rfDoaa1.png");
+}
+.right-wall {
+  background-image: url("images/SmHhgUn.png");
+}
+.top-wall {
+  background-image: url("images/QA257Bj.png");
+}
+.bottom-wall {
+  background-image: url("images/vWJWmvb.png");
+}
+.top-right-wall {
+  background-image: url("images/z0OmBd1.jpg");
+}
+.top-left-wall {
+  background-image: url("images/xlpUxIm.png");
+}
+.bottom-right-wall {
+  background-image: url("images/84oyTFy.png");
+}
+.bottom-left-wall {
+  background-image: url("images/awnTfNC.png");
+}
+.left-door {
+  background-image: url("images/okdJNls.png");
+}
+.top-door {
+  background-image: url("images/U9nre4n.png");
+}
+.stairs {
+  background-image: url("images/VghkL08.png");
+}
+.lanterns {
+  background-image: url("images/wiSiY09.png");
+}
+.fire-pot {
+  background-image: url("images/I7xSp7w.png");
+}
+.slicer-enemy {
+  background-image: url("images/c6JFi5Z.png");
+}
+.skeletor-enemy {
+  background-image: url("images/Ei1VnX8.png");
+}
+.kaboom {
+  background-image: url("images/o9WizfI.png");
+  position: absolute;
+  width: 48px;
+  height: 48px;
+  z-index: 15;
+  animation: explode 1s ease-out forwards;
+}
+
+@keyframes explode {
+  0% {
+    transform: scale(0.8);
+    opacity: 1;
+  }
+  100% {
+    transform: scale(1.2);
+    opacity: 0;
+  }
+}
+
+/************ CHARACTER ELEMENTS ************/
+
+.slicer-enemy,
+.skeletor-enemy {
+  position: absolute;
+  width: 48px;
+  height: 48px;
+  z-index: 5;
+}
+.link-going-left,
+.link-going-right,
+.link-going-up,
+.link-going-down {
+  position: absolute;
+  width: 48px;
+  height: 48px;
+  z-index: 10;
+}
+.link-going-left {
+  background-image: url("images/1Xq9biB.png");
+}
+.link-going-right {
+  background-image: url("images/yZIb8O2.png");
+}
+.link-going-up {
+  background-image: url("images/UkV0we0.png");
+}
+.link-going-down {
+  background-image: url("images/tVtlP6y.png");
+}
+
+@media screen and (min-width: 300px) {
+  #grid {
+    transform: scale(0.7);
+  }
+  .ui {
+    width: 320px;
+  }
+  p {
+    font-size: 14px;
+  }
+}
+
+@media screen and (min-width: 600px) {
+  #grid {
+    transform: scale(1.2);
+    justify-content: center;
+    align-items: center;
+  }
+  .ui {
+    padding-bottom: 40px;
+    width: 430px;
+  }
+  .ui p {
+    font-size: 1.2rem;
+  }
+  .instructions {
+    padding-top: 40px;
+    font-size: 1.1rem;
+    width: 430px;
+    text-align: center;
+  }
+}
